@@ -47,7 +47,7 @@ Gem::Specification.new do |s|
   end
 
   if s.respond_to? :add_runtime_dependency then
-    s.add_runtime_dependency(%q<resque>.freeze, [">= 1.10", "< 3.0"])
+    s.add_runtime_dependency(%q<resque>.freeze, [">= 1.10", "< 4.0"])
     s.add_development_dependency(%q<rspec>.freeze, [">= 0"])
     s.add_development_dependency(%q<bundler>.freeze, [">= 0"])
     s.add_development_dependency(%q<jeweler>.freeze, [">= 0"])
@@ -55,7 +55,7 @@ Gem::Specification.new do |s|
     s.add_development_dependency(%q<yajl-ruby>.freeze, ["~> 1.2"])
     s.add_development_dependency(%q<json>.freeze, ["~> 1.5.3"])
   else
-    s.add_dependency(%q<resque>.freeze, [">= 1.10", "< 3.0"])
+    s.add_dependency(%q<resque>.freeze, [">= 1.10", "< 4.0"])
     s.add_dependency(%q<rspec>.freeze, [">= 0"])
     s.add_dependency(%q<bundler>.freeze, [">= 0"])
     s.add_dependency(%q<jeweler>.freeze, [">= 0"])
